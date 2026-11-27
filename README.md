@@ -30,6 +30,7 @@ git clone https://github.com/UlugbekSalaev/UzMorph-Transformers.git
 cd UzMorph-Transformers
 pip install -r requirements.txt
 ```
+## Setup from PyPi
 ```bash
 pip install uzmorph-net
 
