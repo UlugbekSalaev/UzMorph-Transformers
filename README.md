@@ -45,7 +45,7 @@ analyzer.print_result("Bolalar maktabga ketishdi.")
 ```
 Bolalar            bola            NOUN   case=Nom|number=Plur
 maktabga           maktab          NOUN   case=Dat
-ketishdi           ketish          VERB   _
+ketishdi           ket             VERB   _
 .                  .               PUNCT  _
 ```
 
