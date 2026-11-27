@@ -30,6 +30,24 @@ git clone https://github.com/UlugbekSalaev/UzMorph-Transformers.git
 cd UzMorph-Transformers
 pip install -r requirements.txt
 ```
+```bash
+pip install uzmorph-net
+
+from uzmorphnet import UzMorphNet
+analyzer = UzMorphNet()
+# Structured output
+results = analyzer.analyze("Bolalar maktabga ketishdi.")
+for item in results:
+    print(item["word"], "->", item["lemma"], item["pos"], item["features"])
+# Formatted table output
+analyzer.print_result("Bolalar maktabga ketishdi.")
+```
+```
+Bolalar            bola            NOUN   case=Nom|number=Plur
+maktabga           maktab          NOUN   case=Dat
+ketishdi           ketish          VERB   _
+.                  .               PUNCT  _
+```
 
 ## Check the data (about 5 minutes, no GPU)
 
