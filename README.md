@@ -2,7 +2,7 @@
 
 **Adaptive Context–Morphology Gating and Grammatical Constraints for Neural Morphological Analysis of Uzbek**
 
-AI (MDPI), O. Yusupov, U. Salaev, A. Babayarov, Sh. Kholikulov
+*AI (MDPI)*, O. Yusupov, U. Salaev, A. Babayarov, Sh. Kholikulov
 
 This repository contains the Gold and Silver data, the five experimental splits, and the code needed to train the model, run the ablations, and recompute the analyses reported in the manuscript.
 
