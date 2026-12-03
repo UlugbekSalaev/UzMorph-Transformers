@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software, data or splits, please cite the paper below."
+title: "uzmorph-net (UzMorphNet): adaptive context-morphology gating and grammatical constraints for neural morphological analysis of Uzbek"
+type: software
+authors:
+  - family-names: Yusupov
+    given-names: Ozod
+    affiliation: "Sharof Rashidov Samarkand State University"
+  - family-names: Salaev
+    given-names: Ulugbek
+    orcid: "https://orcid.org/0000-0003-3020-7099"
+    affiliation: "Urgench State University named after Abu Rayhan Biruni"
+  - family-names: Babayarov
+    given-names: Abdusattor
+    affiliation: "Regional Center for Retraining and Advanced Training of Pedagogical Personnel, Sharof Rashidov Samarkand State University"
+  - family-names: Kholikulov
+    given-names: Sherzod
+    affiliation: "Economic and Pedagogical University"
+repository-code: "https://github.com/UlugbekSalaev/uzmorph-net"
+url: "https://pypi.org/project/uzmorph-net/"
+license: MIT
+version: "0.2.0"
+date-released: "2026-12-02"
+keywords:
+  - Uzbek
+  - morphological analysis
+  - lemmatization
+  - adaptive gating
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Yusupov
+      given-names: Ozod
+    - family-names: Salaev
+      given-names: Ulugbek
+      orcid: "https://orcid.org/0000-0003-3020-7099"
+    - family-names: Babayarov
+      given-names: Abdusattor
+    - family-names: Kholikulov
+      given-names: Sherzod
+  title: "Adaptive Context-Morphology Gating and Grammatical Constraints for Neural Morphological Analysis of Uzbek"
+  journal: "AI"
+  publisher:
+    name: "MDPI"
+  year: 2026
+  notes: "Accepted for publication"

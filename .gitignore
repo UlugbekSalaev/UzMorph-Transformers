@@ -36,3 +36,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.tex
+
+# The bundled model of the pip package must be in the repository
+!uzmorphnet/checkpoints/*.pt
+
+# Training outputs and package builds
+results/
+build/
+dist/
+*.egg-info/

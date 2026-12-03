@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uzmorph-net"
+version = "0.2.0"
+authors = [
+    { name = "Ulugbek Salaev", email = "ulugbek0302@gmail.com" },
+    { name = "Ozod Yusupov" },
+]
+description = "Joint POS tagging, morphological feature prediction and lemmatization of Uzbek sentences with adaptive context-morphology gating"
+readme = "README_PYPI.md"
+requires-python = ">=3.8"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["uzbek", "morphological analysis", "lemmatization", "pos tagging", "universal dependencies",
+            "nlp", "multi-task learning", "gating"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = ["torch>=1.12"]
+
+[project.urls]
+Homepage = "https://github.com/UlugbekSalaev/uzmorph-net"
+Source = "https://github.com/UlugbekSalaev/uzmorph-net"
+
+[project.scripts]
+uzmorph-net = "uzmorphnet.cli:main"
+
+[tool.setuptools]
+packages = ["uzmorphnet", "uzmorphnet.model"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+uzmorphnet = ["checkpoints/*.pt"]
